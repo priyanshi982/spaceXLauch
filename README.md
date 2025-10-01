@@ -25,26 +25,36 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+# 🚀 Expo Map App
 
-When you're ready, run:
+This is an [Expo](https://expo.dev) project bootstrapped with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).  
+The app demonstrates **map integration, permission handling, and mission listing** using React Native + Expo.
 
-```bash
-npm run reset-project
-```
+---
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📍 Features
 
-## Learn more
+- Map implementation with **react-native-maps** (Expo-compatible).
+- Marker rendering for mission locations.
+- Directions & distance is shown using **react-native-maps-directions**
+- Used Google API Key for directions
+- Current Location is fetched using **expo-location**
+- Location permission handling (iOS & Android).
+- Pull-to-refresh on mission list.
+- Search functionality for missions.
+- Clean UI with loaders and error states.
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🗺️ Map Implementation
 
-## Join the community
+The app uses:
 
-Join our community of developers creating universal apps.
+- [`react-native-maps`](https://github.com/react-native-maps/react-native-maps) → to render maps and markers.
+- **Expo Location** (`expo-location`) → to fetch device’s current location.
+- **Custom styles** → for map containers, markers, and UI overlays.
+- **react-native-maps-directions** → for Directions & distance.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🗺️ScreenShots & Screen Recording link
+
+- https://drive.google.com/drive/folders/1x414a8JaOZP-RsGqJQe3kRp--Zn-3XJu?usp=sharing
